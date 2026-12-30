@@ -1,0 +1,13 @@
+﻿44c94a6 refactor: extract booking routes into server/bookings.js
+6272d89 test: add characterization tests for uncovered booking routes
+899e24a chore: starting point
+
+commit 44c94a685a2b721745bd129f573ab99866fbc9f8
+Author: Higa_Wateru <fc.canhcut1@gmail.com>
+Date:   Wed Dec 30 09:52:24 2026 +0700
+
+    refactor: extract booking routes into server/bookings.js
+
+ server/bookings.js | 230 +++++++++++++++++++++++++++++++++++++++++++++++++++++
+ server/index.js    | 206 +----------------------------------------------
+ 2 files changed, 233 insertions(+), 203 deletions(-)

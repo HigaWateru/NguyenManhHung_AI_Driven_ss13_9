@@ -1,0 +1,32 @@
+=== EX09 WEB UI VERIFICATION ===
+URL: http://localhost:5190/ (proxied /api -> http://localhost:5191)
+Date: 2026-12-30
+Screenshot: evidence/web-ui-verification.png
+
+1. Dat 1 lich don:
+   - Phong Sen | "Họp kiểm thử đơn" | 10/04/2027 | 09:00-10:00 | khong lap
+   - Ket qua: hien thong bao "Đã đặt phòng".
+
+2. Dat 1 chuoi lap hang tuan:
+   - Phong Truc | "Họp kiểm thử chuỗi" | 12/04/2027 | 14:00-15:00 | lap 3 tuan
+   - Ket qua: hien thong bao "Đã đặt 3 buổi hằng tuần".
+
+3. Kiem tra tab "Lịch của tôi":
+   - 2 lich seed ("Họp nhóm tuần", "Demo cho khách"): "Đã đặt".
+   - "Họp kiểm thử đơn" (1 the): "Đã đặt".
+   - "Họp kiểm thử chuỗi" (3 the: 12/04/2027, 19/04/2027, 26/04/2027, nhan "Lặp hằng tuần"): "Đã đặt".
+
+4. Huy 1 lich don:
+   - Bam "Hủy lịch" tren "Họp kiểm thử đơn" -> bam "Xác nhận hủy".
+   - Ket qua: chuyen sang "Đã hủy", an nut "Hủy lịch".
+
+5. Huy 1 chuoi lap:
+   - Bam "Hủy lịch" tren buoi 12/04/2027 cua "Họp kiểm thử chuỗi" -> bam "Hủy các buổi còn lại".
+   - Ket qua: ca 3 buoi (12/04/2027, 19/04/2027, 26/04/2027) chuyen sang "Đã hủy", giu nhan "Lặp hằng tuần", an nut "Hủy lịch".
+
+6. Tai lai trang (Reload) va mo lai "Lịch của tôi":
+   - Ca 4 lich da huy van giu trang thai "Đã hủy"; 2 lich seed van la "Đã đặt".
+
+Ghi chu UI quan sat duoc (khong sua trong commit refactor):
+- Khi moi tai trang lan dau, o <select> Phong hien trong thoang qua cho den khi tuong tac du DOM da chon Phong Sen.
+- Hop thoai huy chuoi co 3 nut bi xuong 2 dong tren khung nhin hien tai.
